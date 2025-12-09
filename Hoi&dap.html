@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hỏi & đáp - Play Together FanSite</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <header>
+    <div class="top-right">
+        <a href="#" class="btn">Đăng nhập</a>
+        <a href="#" class="btn">Đăng ký</a>
+    </div>
+
+    <div class="logo">
+        <img src="https://img.zing.vn/products/playtogether/share-2908.jpg" alt="Play Together Logo">
+        <h1>Play Together</h1>
+    </div>
+    <p class="slogan">Cùng nhau khám phá thế giới Kawaii!</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="Trangchu.html">Trang chủ</a></li>
+        <li><a href="Gioithieu.html">Giới thiệu</a></li>
+        <li><a href="Lienhe.html">Liên hệ</a></li>
+        <li><a href="Gopy.html">Góp ý</a></li>
+        <li><a href="Hoi&dap.html" class="active">Hỏi & Đáp</a></li>
+    </ul>
+</nav>
+
+<!-- content chính theo style trang chủ -->
+<section class="content">
+    <div class="qa-section">
+        <div class="qa-header">
+            <h2>Hỏi & Đáp - Câu hỏi thường gặp</h2>
+            <p style="margin:0;">Nhấn vào câu hỏi để xem đáp án. Nếu không tìm thấy câu trả lời, gửi câu hỏi ở dưới.</p>
+        </div>
+
+        <div class="accordion" id="accordion">
+            <div class="accordion-item">
+                <div class="accordion-question" data-id="q1">
+                    <span>1. Làm sao để câu cá hiếm?</span>
+                    <span class="chev">▶</span>
+                </div>
+                <div class="accordion-answer">
+                    Bạn nên dùng mồi hiếm, đến các điểm câu đặc biệt (bến tàu, hồ núi lửa), câu vào thời sự kiện hoặc thử ở các khu vực mới mở.
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-question" data-id="q2">
+                    <span>2. Làm thế nào để kiếm tiền nhanh?</span>
+                    <span class="chev">▶</span>
+                </div>
+                <div class="accordion-answer">
+                    Làm nhiệm vụ hàng ngày, tham gia sự kiện, chạy giao hàng hoặc bán vật phẩm hiếm; phối hợp nhiều hoạt động để tăng thu nhập.
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-question" data-id="q3">
+                    <span>3. Tại sao không vào được game?</span>
+                    <span class="chev">▶</span>
+                </div>
+                <div class="accordion-answer">
+                    Thử kiểm tra kết nối mạng, cập nhật ứng dụng/game lên phiên bản mới nhất, khởi động lại thiết bị hoặc kiểm tra trạng thái server.
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-question" data-id="q4">
+                    <span>4. Làm sao thêm bạn bè trong game?</span>
+                    <span class="chev">▶</span>
+                </div>
+                <div class="accordion-answer">
+                    Click vào avatar người chơi, chọn "Add friend" và chờ họ chấp nhận; bạn có thể gửi lời mời qua mã bạn bè nếu game hỗ trợ.
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-question" data-id="q5">
+                    <span>5. Làm thế nào khôi phục tài khoản?</span>
+                    <span class="chev">▶</span>
+                </div>
+                <div class="accordion-answer">
+                    Liên hệ bộ phận hỗ trợ của nhà phát hành, cung cấp thông tin đăng ký, thời gian chơi, bằng chứng thanh toán (nếu có) để xác minh.
+                </div>
+            </div>
+        </div>
+
+        <!-- form gửi câu hỏi mới -->
+        <div class="ask-box">
+            <h3>Gửi câu hỏi mới</h3> <br> <br> <br> <br> <br> <br> <br> <br>
+            <form id="askForm">
+                <input type="text" id="askName" placeholder="Họ và tên (tuỳ chọn)">
+                <input type="email" id="askEmail" placeholder="Email (để trả lời)">
+                <textarea id="askContent" rows="5" placeholder="Nhập câu hỏi của bạn..." required></textarea>
+                <div style="display:flex; gap:10px; align-items:center; margin-top:8px;">
+                    <button type="submit" class="btn-send">Gửi câu hỏi</button>
+                    <small style="color:#000000;">(*) Chúng tôi sẽ phản hồi trong 1-2 ngày làm việc.</small>
+                </div>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Play Together FanSite - Mọi bản quyền thuộc về nhà phát hành.</p>
+</footer>
+</body>
+</html>
